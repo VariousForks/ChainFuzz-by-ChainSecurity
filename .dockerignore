@@ -1,0 +1,33 @@
+# Version control
+.git
+.gitignore
+
+# Build artifacts (will be built inside container)
+build/bin
+build/gen
+
+# Profiling data
+*.prof
+
+# Node modules (installed inside container)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated fuzzing config
+**/fuzz_config/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+
+# Documentation (not needed in image)
+LICENSE
+CONTRIBUTORS.md
