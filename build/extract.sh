@@ -85,12 +85,12 @@ extract_transactions() {
 	printf "\n${YELLOW} deploying contracts on Ganache${NC}\n"
 	rm -rf build
 	truffle deploy # > /dev/null TODO
-	printf "\n${GREEN} contracts has been deployed on Ganache${NC}\n"
+	printf "\n${GREEN} contracts have been deployed on Ganache${NC}\n"
 	# execute transaction extraction javascript in truffle console
 	truffle compile
 	printf "\n${YELLOW} extracting transactions ${NC}\n"
 	truffle exec ${extract_script}
-	printf "\n${GREEN} transactions has been extracted${NC}\n"
+	printf "\n${GREEN} transactions have been extracted${NC}\n"
 	# rename transactions file according to project VERSION
 	mv ${TRUFFLE_DIR}/transactions.json ${TRUFFLE_DIR}/fuzz_config/transactions_$VERSION.json
 }

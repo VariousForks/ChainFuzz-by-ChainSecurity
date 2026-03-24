@@ -69,7 +69,7 @@ To fuzz the project, you need to run ChainFuzz and provide the metadata file gen
 
 Additional options:
 - `-o 8` generates additional statistics about the called functions and their failure rates
-- `--loglevel=4` provides additional insides into inputs and outputs of the functions
+- `--loglevel=4` provides additional insights into inputs and outputs of the functions
 
 ### Results
 
